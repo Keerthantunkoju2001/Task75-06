@@ -1,0 +1,33 @@
+.about{
+    color: white;
+    background-color: blue;
+    text-align: center;
+    &__nav{
+        color: var(--bs-body-color);
+        background-color: var(--bs-secondary-color);
+        padding: 10px 20px;
+        font-size: 20px;
+        text-align: center;
+        ul{
+            list-style: none;
+            display: flex;
+            text-align: center;
+            
+            li{
+                margin-right: 20px;
+
+                a{
+                    text-decoration: none;
+                    color: var(--bs-light);
+
+                    &:hover{
+                        color: white;
+                        background-color: red;
+                        border-radius: 30px;
+                        padding: 5px;
+                    }
+                }
+            }
+        }
+    }
+}
